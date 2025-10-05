@@ -1,0 +1,27 @@
+{
+    "name": "job-post/job-post",
+    "description": "job-post/job-post",
+    "type": "shopware-platform-plugin",
+    "version": "1.0.0",
+    "license": "MIT",
+    "require": {
+        "shopware/core": "~6.6.0"
+    },
+    "extra": {
+        "shopware-plugin-class": "JobPost\\JobPost",
+        "label": {
+            "de-DE": "Job Post Plugin",
+            "en-GB": "Job Post Plugin"
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "JobPost\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "JobPost\\Tests\\": "tests/"
+        }
+    }
+}
